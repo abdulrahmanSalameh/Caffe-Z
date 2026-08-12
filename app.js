@@ -1,13 +1,21 @@
 let name = prompt(" please Enter your name: ");
 
-let gender = prompt("Please enter your gender(Male /Female)");
 
+function askGender() {
 
-while(((gender!=="male" && gender!=="female") && (gender!=="Male" && gender!=='Female')) ){
+    let gender = prompt("Please enter your gender(Male /Female)");
+
+    while(((gender!=="male" && gender!=="female") && (gender!=="Male" && gender!=='Female')) ){
     gender = prompt("Please enter your gender(Male /Female)");
-
-
 }
+
+return gender;
+}
+
+
+let gender = askGender();
+
+
 
 if(name && (gender==="Male"|| gender==="male") )
 {
@@ -19,6 +27,8 @@ else if (name&& (gender==='Female'||gender==='female')){
     alert("Hello Ms."+name );
 
 }
+
+
 
 
 
