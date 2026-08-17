@@ -42,9 +42,13 @@ main {
 
     display: flex;
 
+    flex-direction: column;
+
     justify-content: center;
 
     align-items: center;
+
+    gap: 30px;
 
     padding: 40px 20px;
 }
@@ -60,6 +64,8 @@ main {
     align-items: center;
 
     gap: 40px;
+
+    flex-wrap: wrap;
 }
 
 
@@ -79,6 +85,17 @@ main {
     font-size: 18px;
 
     line-height: 1.6;
+}
+
+
+.hero > p {
+    width: 100%;
+
+    text-align: center;
+
+    font-size: 17px;
+
+    margin-top: 25px;
 }
 
 
@@ -112,6 +129,36 @@ main {
 }
 
 
+#orderInfo {
+    width: 280px;
+
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px
+        rgba(0, 0, 0, 0.1);
+
+    line-height: 1.6;
+}
+
+
+#orderInfo p {
+    font-size: 20px;
+
+    font-weight: bold;
+
+    margin-top: 0;
+}
+
+
+#orderInfo ol {
+    padding-left: 20px;
+}
+
+
 footer {
     text-align: center;
 
@@ -126,6 +173,8 @@ footer {
 @media (max-width: 700px) {
 
     .hero {
+        width: 100%;
+
         flex-direction: column;
 
         text-align: center;
@@ -138,6 +187,11 @@ footer {
 
 
     .coffee-card {
+        width: 100%;
+    }
+
+
+    #orderInfo {
         width: 100%;
     }
 

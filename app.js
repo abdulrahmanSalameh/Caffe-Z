@@ -68,3 +68,51 @@ function arrPrint(arr=[]){
 }
 
 arrPrint(theFullOrder);
+
+
+
+// DOM code starts here
+
+let orderDiv=document.getElementById("orderInfo");
+
+let nameParagraph=document.createElement("p")
+
+nameParagraph.textContent=name;
+
+orderDiv.appendChild(nameParagraph);
+
+let orderList=document.createElement("ol");
+
+let genderItem = document.createElement("li");
+
+genderItem.textContent=('Gender:' + gender)
+
+let typeItem=document.createElement('li')
+
+typeItem.textContent=('Drink Type: '+typeOfDrink)
+
+let drinkNameItem=document.createElement('li')
+
+drinkNameItem.textContent=("Drink Name: "+ drinkName)
+
+
+orderDiv.appendChild(orderList);
+
+    orderList.appendChild(genderItem)
+orderList.appendChild(typeItem)
+orderList.appendChild(drinkNameItem)
+
+
+
+
+
+let heroSection = document.querySelector(".hero");
+
+let introParagraph=document.createElement('p')
+
+introParagraph.textContent="Caffe Z is a coffee shop where you can choose your favorite hot or cold drink."
+
+heroSection.appendChild(introParagraph);
+
+
+
