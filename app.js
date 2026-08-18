@@ -1,110 +1,3 @@
-let name = prompt(" please Enter your name: ");
-
-
-function askGender() {
-
-    let gender = prompt("Please enter your gender(Male /Female)");
-
-    while(((gender!=="male" && gender!=="female") && (gender!=="Male" && gender!=='Female')) ){
-    gender = prompt("Please enter your gender(Male /Female)");
-}
-
-return gender;
-}
-
-
-let gender = askGender();
-
-
-
-if(name && (gender==="Male"|| gender==="male") )
-{
-    alert("Hello Mr."+ name);
-}
-
-else if (name&& (gender==='Female'||gender==='female')){
-
-    alert("Hello Ms."+name );
-
-}
-
-
-
-
-
-
-
-let typeOfDrink=prompt("Do you need your order (Hot or Cold)");
-
-let drinkName=prompt("Which drink do you want? ");
-
-alert("your order is preparing...");
-
-let theFullOrder=[];
-
-theFullOrder.push(name)
-theFullOrder.push(gender)
-theFullOrder.push(typeOfDrink)
-theFullOrder.push(drinkName)
-
-
-
-function printFullOrder(){
-
-for(let i=0;i<theFullOrder.length;i++){
-    console.log(theFullOrder[i]);
-}    
-}
-
-
-printFullOrder();
-
-function arrPrint(arr=[]){
-
-    for(let i=0;i<arr.length;i++){
-    console.log(arr[i]);
-}    
-
-}
-
-arrPrint(theFullOrder);
-
-
-
-// DOM code starts here
-
-let orderDiv=document.getElementById("orderInfo");
-
-let nameParagraph=document.createElement("p")
-
-nameParagraph.textContent=name;
-
-orderDiv.appendChild(nameParagraph);
-
-let orderList=document.createElement("ol");
-
-let genderItem = document.createElement("li");
-
-genderItem.textContent=('Gender:' + gender)
-
-let typeItem=document.createElement('li')
-
-typeItem.textContent=('Drink Type: '+typeOfDrink)
-
-let drinkNameItem=document.createElement('li')
-
-drinkNameItem.textContent=("Drink Name: "+ drinkName)
-
-
-orderDiv.appendChild(orderList);
-
-    orderList.appendChild(genderItem)
-orderList.appendChild(typeItem)
-orderList.appendChild(drinkNameItem)
-
-
-
-
 
 let heroSection = document.querySelector(".hero");
 
@@ -114,5 +7,85 @@ introParagraph.textContent="Caffe Z is a coffee shop where you can choose your f
 
 heroSection.appendChild(introParagraph);
 
+
+
+let form =document.getElementById("orderForm");
+
+form.addEventListener("submit", function(event){
+
+    event.preventDefault();
+
+    let nameInput=document.getElementById("username");
+    let userName=nameInput.value;
+    console.log(userName);
+
+
+
+
+    let ageInput=document.getElementById("age");
+    let userAge=ageInput.value;
+    console.log(userAge)
+
+
+    let genderinput=document.querySelector('input[name="gender"]:checked')
+    let userGender=genderinput.value;
+    console.log(userGender);
+
+
+    let orderInput=document.getElementById("orderType");
+    let userOrder=orderInput.value;
+    console.log(userOrder );
+
+
+    let drinkInput=document.querySelector('input[name="drinkType"]:checked');
+    let userDrink=drinkInput.value;
+    console.log(userDrink);
+
+
+
+//print the user order
+
+let orderDiv=document.getElementById("orderInfo");
+orderDiv.innerHTML = "";
+
+let nameParagraph=document.createElement("p")
+nameParagraph.textContent=userName;
+orderDiv.appendChild(nameParagraph);
+
+
+let orderList=document.createElement("ol");
+
+
+let genderItem = document.createElement("li");
+genderItem.textContent=('Gender:' + userGender)
+
+
+let ageItem = document.createElement("li");
+ageItem.textContent = ('Age: ' + userAge);
+
+
+let typeItem=document.createElement('li')
+typeItem.textContent=('Drink Type: '+userDrink)
+
+
+let drinkNameItem=document.createElement('li')
+drinkNameItem.textContent=("Drink Name: "+ userOrder)
+
+
+
+
+orderDiv.appendChild(orderList);
+orderList.appendChild(ageItem);
+orderList.appendChild(genderItem)
+orderList.appendChild(typeItem)
+orderList.appendChild(drinkNameItem)
+
+
+
+
+    
+
+    
+})
 
 

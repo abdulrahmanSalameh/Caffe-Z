@@ -1,97 +1,186 @@
-<!DOCTYPE html>
+    <!DOCTYPE html>
 
-<html lang="en">
+    <html lang="en">
 
-<head>
+    <head>
 
-    <meta charset="UTF-8">
+        <meta charset="UTF-8">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        >
 
-    <title>Caffe Z</title>
+        <title>Caffe Z</title>
 
-    <link
-        rel="stylesheet"
-        href="style.css"
-    >
+        <link
+            rel="stylesheet"
+            href="style.css"
+        >
 
-</head>
+    </head>
 
-<body>
-
-
-    <header>
-
-        <h1>Caffe Z</h1>
-
-        <p>
-            Fresh coffee, good mood.
-        </p>
-
-    </header>
+    <body>
 
 
-    <main>
+        <header>
 
-        <section class="hero">
+            <h1>Caffe Z</h1>
 
-            <div class="hero-text">
+            <p>
+                Fresh coffee, good mood.
+            </p>
 
-                <h2>
-                    Welcome to Caffe Z
-                </h2>
-
-                <p>
-                    Start your day with your favorite drink.
-                </p>
-
-                <p>
-                    Your order will be taken when you open the page.
-                </p>
-
-            </div>
+        </header>
 
 
-            <div class="coffee-card">
+        <main>
 
-                <div class="coffee-icon">
-                    ☕
+            <section class="hero">
+
+                <div class="hero-text">
+
+                    <h2>
+                        Welcome to Caffe Z
+                    </h2>
+
+                    <p>
+                        Start your day with your favorite drink.
+                    </p>
+
+                    <p>
+                        Your order will be taken when you open the page.
+                    </p>
+
                 </div>
 
-                <h3>
-                    Your Drink
-                </h3>
 
-                <p>
-                    Hot or cold, choose what you like.
-                </p>
+                <div class="coffee-card">
+
+                    <div class="coffee-icon">
+                        ☕
+                    </div>
+
+                    <h3>
+                        Your Drink
+                    </h3>
+
+                    <p>
+                        Hot or cold, choose what you like.
+                    </p>
+
+                </div>
+
+            </section>
+
+    <form id="orderForm">
+
+    <label for="username">
+        Name:
+    </label>
+
+    <input
+        type="text"
+        id="username"
+    >
+
+    <br><br>
+
+
+    <label for="age">
+        Age:
+    </label>
+
+    <input
+        type="number"
+        id="age"
+    >
+
+    <br><br>
+
+
+    <label>
+        Gender:
+    </label>
+
+    <input
+        type="radio"
+        name="gender"
+        value="Male"
+        required
+    >
+    Male
+
+    <input
+        type="radio"
+        name="gender"
+        value="Female"
+        
+    >
+    Female
+
+    <br><br>
+
+
+    <label for="orderType">
+        Order Type:
+    </label>
+
+    <input
+        type="text"
+        id="orderType"
+    >
+
+    <br><br>
+
+
+    <label>
+        Drink:
+    </label>
+
+    <input
+        type="radio"
+        name="drinkType"
+        value="Hot"
+        required
+    >
+    Hot
+
+    <input
+        type="radio"
+        name="drinkType"
+        value="Cold"
+    >
+    Cold
+
+    <br><br>
+
+
+    <button type="submit">
+        Submit
+    </button>
+
+</form>
+
+            <div id="orderInfo">
 
             </div>
 
-        </section>
-
-        <div id="orderInfo">
-
-        </div>
-
-    </main>
+        </main>
 
 
-    <footer>
+        <footer>
 
-        <p>
-            Caffe Z
-        </p>
+            <p>
+                Caffe Z
+            </p>
 
-    </footer>
-
-
-    <script src="app.js"></script>
+        </footer>
 
 
-</body>
+        <script src="app.js"></script>
 
-</html>
+
+    </body>
+
+    </html>
